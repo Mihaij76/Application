@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="8dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:id="@+id/tvStudentName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nume Student"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etGradeValue"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:hint="Notă"
+            android:inputType="text"
+            android:gravity="center"
+            android:background="@android:drawable/edit_text"/>
+
+        <EditText
+            android:id="@+id/etGradeFeedback"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Feedback (Opțional)"
+            android:layout_marginStart="8dp"
+            android:background="@android:drawable/edit_text"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnSaveGrade"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Salvează"
+        android:layout_gravity="end"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginTop="4dp"/>
+
+</LinearLayout>
